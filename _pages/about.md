@@ -488,22 +488,6 @@ redirect_from:
 
 ## 📚 Selected Publications
 
-<!-- CARE-Edit -->
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">CVPR2026</div>
-      <img src="/images/pubs/CARE-Edit.png" alt="CARE-Edit" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><a href="https://arxiv.org/abs/2603.08589">CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing</a></p>
-    <p><strong>Yucheng Wang</strong><sup>*</sup>, Zedong Wang<sup>*</sup>, Yuetong Wu, Yue Ma, Dan Xu <br></p>
-    <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2603.08589"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://github.com/CARE-Edit/Code"><i class="fab fa-github" aria-hidden="true"></i>Code</a> <a class="pub-link" href="https://care-edit.github.io/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
-    <p>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
-  </div>
-</div>
-
 <!-- SAFE-Hair -->
 <div class="paper-box">
   <div class="paper-box-image">
@@ -533,6 +517,22 @@ redirect_from:
     <p>Zedong Wang<sup>*</sup>, <strong>Yucheng Wang</strong><sup>*</sup>, Dan Xu <br></p>
     <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.11041"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://jacky1128.github.io/VTP/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
     <p>Conference on Neural Information Processing Systems (NeurIPS), 2026</p>
+  </div>
+</div>
+
+<!-- CARE-Edit -->
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">CVPR2026</div>
+      <img src="/images/pubs/CARE-Edit.png" alt="CARE-Edit" width="100%">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2603.08589">CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing</a></p>
+    <p><strong>Yucheng Wang</strong><sup>*</sup>, Zedong Wang<sup>*</sup>, Yuetong Wu, Yue Ma, Dan Xu <br></p>
+    <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2603.08589"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://github.com/CARE-Edit/Code"><i class="fab fa-github" aria-hidden="true"></i>Code</a> <a class="pub-link" href="https://care-edit.github.io/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
+    <p>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
   </div>
 </div>
 
