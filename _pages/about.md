@@ -561,6 +561,36 @@ redirect_from:
   <a class="pubs-more-btn" href="/publications/">View Full Publication List →</a>
 </div>
 
+## 🎓 Education
+
+<ul class="section-timeline">
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">The Hong Kong University of Science and Technology</span>
+      <span class="tl-date">2024 - Present</span>
+      <span class="tl-detail">Doctor of Philosophy, Computer Science</span>
+    </div>
+    <img class="tl-logo" src="/images/HKUST.png" alt="HKUST logo">
+  </li>
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">ETH Zurich</span>
+      <span class="tl-date">2023 Spring</span>
+      <span class="tl-detail">Exchange student, Computer Science</span>
+    </div>
+    <img class="tl-logo" src="/images/ETH.png" alt="ETH Zurich logo">
+  </li>
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">The Hong Kong University of Science and Technology</span>
+      <span class="tl-date">2020 - 2024 with Academic Achievement Medal</span>
+      <span class="tl-detail">Bachelor of Science, Computer Science</span>
+      <span class="tl-detail">Bachelor of Engineering, Electronic Engineering (Double Major)</span>
+    </div>
+    <img class="tl-logo" src="/images/HKUST.png" alt="HKUST logo">
+  </li>
+</ul>
+
 ## 💼 Experience
 
 <ul class="section-timeline">
@@ -602,36 +632,6 @@ redirect_from:
   </li>-->
  </ul>
 
-## 🎓 Education
-
-<ul class="section-timeline">
-  <li>
-    <div class="tl-body">
-      <span class="tl-title">The Hong Kong University of Science and Technology</span>
-      <span class="tl-date">2024 - Present</span>
-      <span class="tl-detail">Doctor of Philosophy, Computer Science</span>
-    </div>
-    <img class="tl-logo" src="/images/HKUST.png" alt="HKUST logo">
-  </li>
-  <li>
-    <div class="tl-body">
-      <span class="tl-title">ETH Zurich</span>
-      <span class="tl-date">2023 Spring</span>
-      <span class="tl-detail">Exchange student, Computer Science</span>
-    </div>
-    <img class="tl-logo" src="/images/ETH.png" alt="ETH Zurich logo">
-  </li>
-  <li>
-    <div class="tl-body">
-      <span class="tl-title">The Hong Kong University of Science and Technology</span>
-      <span class="tl-date">2020 - 2024 with Academic Achievement Medal</span>
-      <span class="tl-detail">Bachelor of Science, Computer Science</span>
-      <span class="tl-detail">Bachelor of Engineering, Electronic Engineering (Double Major)</span>
-    </div>
-    <img class="tl-logo" src="/images/HKUST.png" alt="HKUST logo">
-  </li>
-</ul>
-
 ## 🎖 Selected Awards
 
 <ul class="section-honors">
@@ -647,20 +647,20 @@ redirect_from:
   <!-- <li><em>2018</em> &nbsp;&nbsp; First Prize in the 24th National Olympiad in Informatics in Provinces (NOIP)</li> -->
 </ul>
 
-## 📝 Journal Reviewer
-
-<ul class="section-honors section-reviewer">
-  <li><em>TPAMI</em> IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
-  <li><em>IJCV</em> International Journal of Computer Vision</li>
-  <li><em>TIP</em> IEEE Transactions on Image Processing</li>
-</ul>
-
 ## 👨‍🏫 Teaching Assistant
 
 <ul class="section-honors section-reviewer section-courses">
   <li><em>COMP2012</em> Object-Oriented Programming and Data Structures</li>
   <li><em>COMP3211</em> Learning, Reasoning, and Decision Making in AI</li>
   <li><em>COMP5422</em> Deep 2D and 3D Visual Scene Understanding</li>
+</ul>
+
+## 📝 Journal Reviewer
+
+<ul class="section-honors section-reviewer">
+  <li><em>TPAMI</em> IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
+  <li><em>IJCV</em> International Journal of Computer Vision</li>
+  <li><em>TIP</em> IEEE Transactions on Image Processing</li>
 </ul>
 
 ## 👀 Visitors
