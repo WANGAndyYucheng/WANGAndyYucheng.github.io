@@ -10,7 +10,8 @@ redirect_from:
 
 <div class="cv-text">
   <p>I'm a third-year Ph.D. student advised by <a class="ref" href="https://www.danxurgb.net">Prof. Dan Xu</a> at The Hong Kong University of Science and Technology (<a class="ref" href="https://hkust.edu.hk/">HKUST</a>). I earned my bachelor’s degree in Computer Science and Electronic Engineering from HKUST. I also spent a semester on exchange at <a class="ref" href="https://ethz.ch/en.html">ETH Zurich</a>, where I was fortunate to work with <a class="ref" href="https://insait.ai/dr-danda-paudel/">Prof. Danda Paudel</a>.</p>
-  <p>My research lies in Generative AI, with a focus on <strong>Controllable</strong> and <strong>Efficient</strong> image/video generation. More recently, I have been increasingly interested in how such generative models can serve for <strong>Embodied Intelligence</strong>. Feel free to reach out for discussions and collaborations.</p>
+  <p>My research interests lie in <strong>generative AI</strong>, particularly in making image and video generation more <strong>controllable</strong> and <strong>efficient</strong>. I am also interested in bridging generative models and <strong>embodied intelligence</strong>, with the broader goal of enabling AI systems to understand, simulate, and interact with the physical world.</p>
+  <p>Feel free to reach out for discussions and collaborations.</p>
 </div>
 
 <style>
@@ -492,30 +493,15 @@ redirect_from:
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">NeurIPS2026</div>
+      <div class="badge">NeurIPS 2026</div>
       <img src="/images/pubs/SAFE-Hair.png" alt="SAFE-Hair" width="100%">
     </div>
   </div>
   <div class="paper-box-text">
     <p><a href="https://arxiv.org/abs/2611.12037">SAFE-Hair: Scalp-Anchored Fields for Exportable Single-View Hair Reconstruction</a></p>
     <p><strong>Yucheng Wang</strong><sup>*</sup>, Zedong Wang<sup>*</sup>, Yuetong Wu, Yue Ma, Dan Xu <br></p>
+    <p>SAFE-Hair reconstructs individual 3D hair strands from a single portrait and exports them for editing and simulation.</p>
     <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.12037"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://github.com/SAFE-Hair/Code"><i class="fab fa-github" aria-hidden="true"></i>Code</a> <a class="pub-link" href="https://safe-hair.github.io/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
-    <p>Conference on Neural Information Processing Systems (NeurIPS), 2026</p>
-  </div>
-</div>
-
-<!-- VTP -->
-<div class="paper-box">
-  <div class="paper-box-image">
-    <div>
-      <div class="badge">NeurIPS2026</div>
-      <img src="/images/pubs/VTP.png" alt="VTP" width="100%">
-    </div>
-  </div>
-  <div class="paper-box-text">
-    <p><a href="https://arxiv.org/abs/2611.11041">Virtual Task Prompting for Multi-Task Scene Understanding</a></p>
-    <p>Zedong Wang<sup>*</sup>, <strong>Yucheng Wang</strong><sup>*</sup>, Dan Xu <br></p>
-    <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.11041"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://jacky1128.github.io/VTP/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
     <p>Conference on Neural Information Processing Systems (NeurIPS), 2026</p>
   </div>
 </div>
@@ -524,15 +510,33 @@ redirect_from:
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">CVPR2026</div>
+      <div class="badge">CVPR 2026</div>
       <img src="/images/pubs/CARE-Edit.png" alt="CARE-Edit" width="100%">
     </div>
   </div>
   <div class="paper-box-text">
     <p><a href="https://arxiv.org/abs/2603.08589">CARE-Edit: Condition-Aware Routing of Experts for Contextual Image Editing</a></p>
     <p><strong>Yucheng Wang</strong><sup>*</sup>, Zedong Wang<sup>*</sup>, Yuetong Wu, Yue Ma, Dan Xu <br></p>
+    <p>CARE-Edit dynamically selects experts at each diffusion step to resolve conflicts between text prompts, masks, and reference images.</p>
     <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2603.08589"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://github.com/CARE-Edit/Code"><i class="fab fa-github" aria-hidden="true"></i>Code</a> <a class="pub-link" href="https://care-edit.github.io/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
     <p>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026</p>
+  </div>
+</div>
+
+<!-- VTP -->
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <div class="badge">NeurIPS 2026</div>
+      <img src="/images/pubs/VTP.png" alt="VTP" width="100%">
+    </div>
+  </div>
+  <div class="paper-box-text">
+    <p><a href="https://arxiv.org/abs/2611.11041">Virtual Task Prompting for Multi-Task Scene Understanding</a></p>
+    <p>Zedong Wang<sup>*</sup>, <strong>Yucheng Wang</strong><sup>*</sup>, Dan Xu <br></p>
+    <p>VTP learns to share information across scene understanding tasks through virtual prompts without changing the vision encoder’s architecture.</p>
+    <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2611.11041"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://jacky1128.github.io/VTP/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
+    <p>Conference on Neural Information Processing Systems (NeurIPS), 2026</p>
   </div>
 </div>
 
@@ -540,13 +544,14 @@ redirect_from:
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <div class="badge">TOG2026</div>
+      <div class="badge">ACM TOG 2026</div>
       <img src="/images/pubs/LiveLight.png" alt="LiveLight" width="100%">
     </div>
   </div>
   <div class="paper-box-text">
     <p><a href="https://living-lighting.github.io/">LiveLight: Real-time Streaming Video Relighting with Interactive Control</a></p>
     <p>Yue Ma, Jiangming Wang, <strong>Yucheng Wang</strong>, Xilai Wang, Zhiyuan Li, Xinyu Wang, Hongyu Liu, Ruofan Liang, Songchun Zhang, Yuxuan Xue, Qifeng Chen <br></p>
+    <p>LiveLight lets users adjust a 3D light’s position, color, and intensity in real time while keeping lighting consistent across video frames.</p>
     <p class="pub-links"><a class="pub-link" href="https://arxiv.org/abs/2608.01771"><i class="fas fa-file-alt" aria-hidden="true"></i>Paper</a> <a class="pub-link" href="https://github.com/mayuelala/LiveLight"><i class="fab fa-github" aria-hidden="true"></i>Code</a> <a class="pub-link" href="https://living-lighting.github.io/"><i class="fas fa-globe" aria-hidden="true"></i>Project Page</a></p>
     <p>ACM Transactions on Graphics (TOG), 2026</p>
   </div>
@@ -555,6 +560,47 @@ redirect_from:
 <div class="pubs-more">
   <a class="pubs-more-btn" href="/publications/">View Full Publication List →</a>
 </div>
+
+## 💼 Experience
+
+<ul class="section-timeline">
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">Kling AI</span>
+      <span class="tl-date">Jul 2026 - Present</span>
+      <span class="tl-detail">Research Intern</span>
+      <span class="tl-detail">Research Focus: Video Generation and Embodied AI</span>
+    </div>
+    <img class="tl-logo" src="/images/klingai_thumb.png" alt="Kling AI logo">
+  </li>
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">SmartMore</span>
+      <span class="tl-date">Nov 2023 - Jan 2024</span>
+      <span class="tl-detail">Research Intern, Mentored by: <a class="ref" href="https://julianjuaner.github.io/">Dr. Yuechen Zhang</a> and <a class="ref" href="https://yukangchen.com/">Dr. Yukang Chen</a></span>
+      <span class="tl-detail">Research Focus: Vision-Language Models</span>
+    </div>
+    <img class="tl-logo" src="/images/SmartMore.png" alt="SmartMore logo">
+  </li>
+  <li>
+    <div class="tl-body">
+      <span class="tl-title">Computer Vision Laboratory, ETH Zurich</span>
+      <span class="tl-date">Aug 2023 - Nov 2023</span>
+      <span class="tl-detail">Research Intern, Mentored by: <a class="ref" href="https://insait.ai/dr-danda-paudel/">Prof. Danda Paudel</a></span>
+      <span class="tl-detail">Research Focus: Generative Models</span>
+    </div>
+    <img class="tl-logo" src="/images/ETH.png" alt="ETH Zurich logo">
+  </li>
+  <!-- <li>
+    <div class="tl-body">
+      <span class="tl-title">Career Hackers @HKSTP</span>
+      <span class="tl-date">Jun 2022 - Aug 2022</span>
+      <span class="tl-detail">Backend Developer, Mentored by: <a class="ref" href="https://www.linkedin.com/in/justin-wang-lap-tang-5523b9175/">Mr. Justin Tang</a></span>
+      <span class="tl-detail">Focus: Amazon Web Services and APIs</span>
+    </div>
+    <img class="tl-logo" src="/images/CH.png" alt="Career Hackers logo">
+  </li>-->
+ </ul>
 
 ## 🎓 Education
 
@@ -586,68 +632,19 @@ redirect_from:
   </li>
 </ul>
 
-## 💼 Experience
-
-<ul class="section-timeline">
-  <!-- <li>
-    <div class="tl-body">
-      <span class="tl-title">Kling AI, Kuaishou Technology</span>
-      <span class="tl-date">Jul 2026 - Present</span>
-      <span class="tl-detail">Research Intern</span>
-      <span class="tl-detail">Focus: Embodied AI</span>
-    </div>
-    <img class="tl-logo" src="/images/klingai_thumb.png" alt="Kling AI logo">
-  </li> -->
-  <li>
-    <div class="tl-body">
-      <span class="tl-title">SmartMore</span>
-      <span class="tl-date">Nov 2023 - Jan 2024</span>
-      <span class="tl-detail">Research Intern, Mentored by: <a class="ref" href="https://julianjuaner.github.io/">Dr. Yuechen Zhang</a> and <a class="ref" href="https://yukangchen.com/">Dr. Yukang Chen</a></span>
-      <span class="tl-detail">Focus: Vision-Language Model</span>
-    </div>
-    <img class="tl-logo" src="/images/SmartMore.png" alt="SmartMore logo">
-  </li>
-  <li>
-    <div class="tl-body">
-      <span class="tl-title">Computer Vision Laboratory @ETH Zurich </span>
-      <span class="tl-date">Aug 2023 - Nov 2023</span>
-      <span class="tl-detail">Research Intern, Mentored by: <a class="ref" href="https://insait.ai/dr-danda-paudel/">Prof. Danda Paudel</a></span>
-      <span class="tl-detail">Focus: Generative Model</span>
-    </div>
-    <img class="tl-logo" src="/images/ETH.png" alt="ETH Zurich logo">
-  </li>
-  <!-- <li>
-    <div class="tl-body">
-      <span class="tl-title">Career Hackers @HKSTP</span>
-      <span class="tl-date">Jun 2022 - Aug 2022</span>
-      <span class="tl-detail">Backend Developer, Mentored by: <a class="ref" href="https://www.linkedin.com/in/justin-wang-lap-tang-5523b9175/">Mr. Justin Tang</a></span>
-      <span class="tl-detail">Focus: Amazon Web Services and APIs</span>
-    </div>
-    <img class="tl-logo" src="/images/CH.png" alt="Career Hackers logo">
-  </li>-->
- </ul>
-
 ## 🎖 Selected Awards
 
 <ul class="section-honors">
   <li><em>2024</em> &nbsp;&nbsp; Hong Kong PhD Fellowship Scheme</li>
   <!-- <li><em>2024</em> &nbsp;&nbsp; HKUST RedBird PhD Scholarship</li> -->
-  <!-- <li><em>2024</em> &nbsp;&nbsp; HKUST Academic Achievement Medal</li> -->
+  <li><em>2024</em> &nbsp;&nbsp; HKUST Academic Achievement Medal</li>
   <!-- <li><em>2023</em> &nbsp;&nbsp; HKSAR Government Scholarship</li> -->
   <li><em>2023</em> &nbsp;&nbsp; HKSAR Government Scholarship Fund - Reaching Out Award</li>
-  <!-- <li><em>2023</em> &nbsp;&nbsp; Lee Hysan Foundation Exchange Scholarship</li> -->
+  <li><em>2023</em> &nbsp;&nbsp; Lee Hysan Foundation Exchange Scholarship</li>
   <li><em>2022</em> &nbsp;&nbsp; HKSAR Government Scholarship</li>
   <li><em>2021</em> &nbsp;&nbsp; The Joseph Lau Luen Hung Charitable Trust Scholarship</li>
   <!-- <li><em>2018</em> &nbsp;&nbsp; Silver Medal in the 4th China Collegiate Programming Contest (CCPC) Northeast Region</li> -->
   <!-- <li><em>2018</em> &nbsp;&nbsp; First Prize in the 24th National Olympiad in Informatics in Provinces (NOIP)</li> -->
-</ul>
-
-## 👨‍🏫 Teaching Assistant
-
-<ul class="section-honors section-reviewer section-courses">
-  <li><em>COMP2012</em> Object-Oriented Programming and Data Structures</li>
-  <li><em>COMP3211</em> Learning, Reasoning, and Decision Making in AI</li>
-  <li><em>COMP5422</em> Deep 2D and 3D Visual Scene Understanding</li>
 </ul>
 
 ## 📝 Journal Reviewer
@@ -656,6 +653,14 @@ redirect_from:
   <li><em>TPAMI</em> IEEE Transactions on Pattern Analysis and Machine Intelligence</li>
   <li><em>IJCV</em> International Journal of Computer Vision</li>
   <li><em>TIP</em> IEEE Transactions on Image Processing</li>
+</ul>
+
+## 👨‍🏫 Teaching Assistant
+
+<ul class="section-honors section-reviewer section-courses">
+  <li><em>COMP2012</em> Object-Oriented Programming and Data Structures</li>
+  <li><em>COMP3211</em> Learning, Reasoning, and Decision Making in AI</li>
+  <li><em>COMP5422</em> Deep 2D and 3D Visual Scene Understanding</li>
 </ul>
 
 ## 👀 Visitors
